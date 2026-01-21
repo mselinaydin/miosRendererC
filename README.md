@@ -1,4 +1,14 @@
-My ray tracing project. Now with Metal support! Denoising with AI (Intel Open Image Denoise)!
+My ray tracing project. Now with Metal support! Denoising with AI (Intel Open Image Denoise)! PyTorch C++ support integrated!
+
+## Dependencies
+
+### macOS
+If you're on macOS, you need to install libomp (OpenMP library) which is required by PyTorch:
+```bash
+brew install libomp
+```
+
+### Building and Running
 
 To run the project in its simplest form:
 Go to root directory of the project in terminal and do these
@@ -8,6 +18,8 @@ Go to root directory of the project in terminal and do these
 - cmake ..
 - make
 - ./miosRenderer
+
+**Note:** The first time you run cmake, it will automatically download LibTorch (PyTorch C++ library) which may take a few minutes depending on your internet connection.
 
 To show images on screen using Metal:
 
